@@ -2,9 +2,22 @@
 
 Public Windows VST3 binary releases for the SHP plugin suite.
 
-This repository hosts **only compiled `.zip` artefacts** of the SHP plugins — there is no source code here. Builds are produced by CI in the corresponding private source repositories and cross-published here as GitHub Releases.
+This repository hosts **only compiled `.zip` artefacts** and the **versioned PDF manuals** for each SHP plugin — there is no source code here. Builds are produced by CI in the corresponding private source repositories under [`Sombre-Harfang-Productions`](https://github.com/Sombre-Harfang-Productions) and cross-published here as GitHub Releases.
 
-The **[SHP Plugin Manager](https://github.com/akheron98/shp-plugin-manager)** discovers these releases via the [`shp-plugin-registry`](https://github.com/akheron98/shp-plugin-registry) manifest and installs them on user machines.
+The **[SHP Plugin Manager](https://github.com/Sombre-Harfang-Productions/shp-plugin-manager)** discovers these releases via the [`shp-plugin-registry`](https://github.com/Sombre-Harfang-Productions/shp-plugin-registry) manifest and installs them on user machines.
+
+## Available plugins
+
+| Plugin | Slug | Category | Source repo |
+|---|---|---|---|
+| **SHP Vocal Strip** | `vocalstrip` | Channel strip | [`shp-vocalstrip`](https://github.com/Sombre-Harfang-Productions/shp-vocalstrip) |
+| **SHP Guitar Strip** | `guitarstrip` | Channel strip | [`shp-guitarstrip`](https://github.com/Sombre-Harfang-Productions/shp-guitarstrip) |
+| **SHP Bass Strip** | `bassstrip` | Channel strip | [`shp-bassstrip`](https://github.com/Sombre-Harfang-Productions/shp-bassstrip) |
+| **SHP Multiband Tube Saturator** | `multibandsaturator` | Saturation | [`shp-multibandsaturator`](https://github.com/Sombre-Harfang-Productions/shp-multibandsaturator) |
+| **SHP Double Tracking** | `doubletracking` | Stereo imaging | [`shp-doubletracking`](https://github.com/Sombre-Harfang-Productions/shp-doubletracking) |
+| **SHP Drum Bus** | `drumbus` | Bus processor | [`shp-drumbus`](https://github.com/Sombre-Harfang-Productions/shp-drumbus) |
+
+Browse all releases here: <https://github.com/Sombre-Harfang-Productions/shp-builds/releases>
 
 ## Tag naming
 
@@ -12,7 +25,24 @@ Releases use `<slug>-v<version>` so multiple plugins coexist on the same repo:
 
 - `vocalstrip-v0.1.1`
 - `guitarstrip-v0.1.1`
-- `bassstrip-v0.1.1`
+- `bassstrip-v0.2.3`
 - `multibandsaturator-v0.1.1`
+- `doubletracking-v0.1.0`
+- `drumbus-v0.1.0`
 
-Each Release attaches a single `.zip` asset containing the `.vst3` folder bundle.
+## Release assets
+
+Each Release attaches **two** files:
+
+1. **`shp-<slug>-<version>-win64.zip`** — the `.vst3` folder bundle, ready to install.
+2. **`SHP.<Name>.-.Manual.v<version>.pdf`** — the user manual, auto-generated from the plugin's `MANUAL_FR.md` at release time. Spaces in the plugin name are replaced by dots in the asset filename.
+
+The SHP Plugin Manager downloads the zip on install/update; the "MANUEL" button inside each plugin links directly to the PDF for the installed version.
+
+## How a release lands here
+
+1. Developer pushes a tag `vX.Y.Z` on a plugin's private source repo (e.g. `shp-drumbus`).
+2. CI on that repo builds the VST3 on `windows-2022`, generates the PDF manual, and uses a fine-grained PAT (`BUILDS_PAT`) to cross-publish a Release here under `<slug>-vX.Y.Z`.
+3. Users running the manager see the new version on next Refresh.
+
+See [`CLAUDE.md`](https://github.com/Sombre-Harfang-Productions) (in any plugin source repo) for the full release recipe.
