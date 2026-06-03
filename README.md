@@ -12,10 +12,14 @@ The **[SHP Plugin Manager](https://github.com/Sombre-Harfang-Productions/shp-plu
 |---|---|---|---|
 | **SHP Vocal Strip** | `vocalstrip` | Channel strip | [`shp-vocalstrip`](https://github.com/Sombre-Harfang-Productions/shp-vocalstrip) |
 | **SHP Guitar Strip** | `guitarstrip` | Channel strip | [`shp-guitarstrip`](https://github.com/Sombre-Harfang-Productions/shp-guitarstrip) |
+| **SHP Guitar Roar** | `guitarroar` | Amp simulator | [`shp-guitarroar`](https://github.com/Sombre-Harfang-Productions/shp-guitarroar) |
 | **SHP Bass Strip** | `bassstrip` | Channel strip | [`shp-bassstrip`](https://github.com/Sombre-Harfang-Productions/shp-bassstrip) |
 | **SHP Multiband Tube Saturator** | `multibandsaturator` | Saturation | [`shp-multibandsaturator`](https://github.com/Sombre-Harfang-Productions/shp-multibandsaturator) |
 | **SHP Double Tracking** | `doubletracking` | Stereo imaging | [`shp-doubletracking`](https://github.com/Sombre-Harfang-Productions/shp-doubletracking) |
 | **SHP Drum Bus** | `drumbus` | Bus processor | [`shp-drumbus`](https://github.com/Sombre-Harfang-Productions/shp-drumbus) |
+| **SHP Master Bus** | `master` | Master bus | [`shp-master`](https://github.com/Sombre-Harfang-Productions/shp-master) |
+| **SHP Atmos** | `atmos` | Reverb | [`shp-atmos`](https://github.com/Sombre-Harfang-Productions/shp-atmos) |
+| **SHP Deharsh** | `deharsh` | Resonance suppressor | [`shp-deharsh`](https://github.com/Sombre-Harfang-Productions/shp-deharsh) |
 
 Browse all releases here: <https://github.com/Sombre-Harfang-Productions/shp-builds/releases>
 
@@ -25,10 +29,14 @@ Releases use `<slug>-v<version>` so multiple plugins coexist on the same repo:
 
 - `vocalstrip-v0.1.1`
 - `guitarstrip-v0.1.1`
+- `guitarroar-v0.1.0`
 - `bassstrip-v0.2.3`
 - `multibandsaturator-v0.1.1`
 - `doubletracking-v0.1.0`
 - `drumbus-v0.1.0`
+- `master-v0.1.0`
+- `atmos-v0.1.0`
+- `deharsh-v0.1.0`
 
 ## Release assets
 
