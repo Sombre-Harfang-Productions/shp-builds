@@ -6,6 +6,8 @@ This repository hosts **only compiled `.zip` artefacts** and the **versioned PDF
 
 The **[SHP Plugin Manager](https://github.com/Sombre-Harfang-Productions/shp-plugin-manager)** discovers these releases via the [`shp-plugin-registry`](https://github.com/Sombre-Harfang-Productions/shp-plugin-registry) manifest and installs them on user machines.
 
+> **Note on DecentSampler sample libraries:** Sample libraries (such as **LYTANY - Synth**, **LYTANY - Sampler**, and **LYTANY - Drums**) are **not** hosted on `shp-builds`. They are served file-by-file from `shp-libraries.gabtech.ca` and indexed under `libraries` in [`shp-plugin-registry`](https://github.com/Sombre-Harfang-Productions/shp-plugin-registry#sample-libraries-decentsampler) (requires SHP Plugin Manager ≥ `v0.2.0`).
+
 ## Available plugins
 
 | Plugin | Slug | Category | Source repo |
