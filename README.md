@@ -6,7 +6,7 @@ This repository hosts **only compiled `.zip` artefacts** and the **versioned PDF
 
 The **[SHP Plugin Manager](https://github.com/Sombre-Harfang-Productions/shp-plugin-manager)** discovers these releases via the [`shp-plugin-registry`](https://github.com/Sombre-Harfang-Productions/shp-plugin-registry) manifest and installs them on user machines.
 
-> **Note on DecentSampler sample libraries:** Sample libraries (such as **LYTANY - Synth**, **LYTANY - Sampler**, and **LYTANY - Drums**) are **not** hosted on `shp-builds`. They are served file-by-file from `shp-libraries.gabtech.ca` and indexed under `libraries` in [`shp-plugin-registry`](https://github.com/Sombre-Harfang-Productions/shp-plugin-registry#sample-libraries-decentsampler) (requires SHP Plugin Manager ≥ `v0.2.0`).
+> **Note on DecentSampler sample libraries:** Sample libraries (such as the **LYTANY Synth** editions — Basalt, Muscovite, Brutalist, Obsidian — plus **LYTANY - Sampler** and **LYTANY - Drums**) are **not** hosted on `shp-builds`. They are served file-by-file from `shp-libraries.gabtech.ca` and indexed under `libraries` in [`shp-plugin-registry`](https://github.com/Sombre-Harfang-Productions/shp-plugin-registry#sample-libraries-decentsampler) (requires SHP Plugin Manager ≥ `v0.2.0`).
 
 ## Available plugins
 
@@ -22,6 +22,7 @@ The **[SHP Plugin Manager](https://github.com/Sombre-Harfang-Productions/shp-plu
 | **SHP Master Bus** | `master` | Master bus | [`shp-master`](https://github.com/Sombre-Harfang-Productions/shp-master) |
 | **SHP Atmos** | `atmos` | Reverb | [`shp-atmos`](https://github.com/Sombre-Harfang-Productions/shp-atmos) |
 | **SHP Deharsh** | `deharsh` | Resonance suppressor | [`shp-deharsh`](https://github.com/Sombre-Harfang-Productions/shp-deharsh) |
+| **The Monument** | `monument` | Synthesizer | LYTANY Brutalist Labs |
 
 Browse all releases here: <https://github.com/Sombre-Harfang-Productions/shp-builds/releases>
 
@@ -39,6 +40,7 @@ Releases use `<slug>-v<version>` so multiple plugins coexist on the same repo:
 - `master-v0.1.0`
 - `atmos-v0.1.0`
 - `deharsh-v0.1.0`
+- `monument-v1.0.0`
 
 ## Release assets
 
